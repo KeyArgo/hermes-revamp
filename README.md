@@ -44,7 +44,7 @@ One player state on a loopback server feeds every surface and the agent as well.
 
 REVamp needs Hermes Agent 0.22.5 or newer.
 
-1. Install from this repository (or from the catalog by name once it is listed there):
+1. Install from this repository (or from the catalog by name with `hermes plugins install revamp`):
 
    ```bash
    hermes plugins install KeyArgo/hermes-revamp
@@ -285,3 +285,16 @@ REVamp is [MIT licensed](LICENSE). Narrow-pane layout, themes and the illustrate
   <a href="https://github.com/inovinlabs/hermes-design-studio">Design Studio</a> ·
   <a href="https://github.com/inovinlabs/hermes-antisloop">Anti-Slop</a></sub>
 </p>
+
+## More from the InovinLabs Hermes Suite
+
+All six plugins are live in the official Nous Hermes Plugin Catalog — local-first, privacy-first, zero telemetry. Browse the full hub at **[keyargo.github.io/hermes-suite](https://keyargo.github.io/hermes-suite/)**.
+
+| Plugin | What it does | Install |
+|---|---|---|
+| **[Omniscience](https://keyargo.github.io/hermes-suite/omniscience.html)** | Local LLM tracing, live execution graph & deterministic replay | `hermes plugins install omniscience` |
+| **[REVamp](https://keyargo.github.io/hermes-suite/revamp.html)** | Winamp-style music, audiobook & radio player with MilkDrop | `hermes plugins install revamp` |
+| **[Aura](https://keyargo.github.io/hermes-suite/aura.html)** | YouTube film pane & 140-preset MilkDrop / Butterchurn visualizer | `hermes plugins install aura` |
+| **[Music Studio](https://keyargo.github.io/hermes-suite/music-studio.html)** | AI music generator & songwriting studio (ACE-Step / MiniMax) | `hermes plugins install hermes-music-studio` |
+| **[Hail Hermes](https://keyargo.github.io/hermes-suite/hail-hermes.html)** | Push-to-talk voice assistant & Wear OS smartwatch companion | `hermes plugins install hail-hermes` |
+| **[Game Center](https://keyargo.github.io/hermes-suite/game-center.html)** | Refereed chess, go, checkers, blackjack & more inside Desktop | `hermes plugins install hermes-gameshelf` |
