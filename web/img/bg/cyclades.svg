@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#245587"/><stop offset=".5" stop-color="#a6d1d7"/>
+  </linearGradient>
+  <linearGradient id="sea" x2="0" y2="1">
+    <stop stop-color="#358ca4"/><stop offset=".55" stop-color="#14668e"/><stop offset="1" stop-color="#092f58"/>
+  </linearGradient>
+  <g id="house">
+    <path fill="#f7eedc" d="M0 0h119v111H0Z"/>
+    <path fill="#96b6cd" d="M119 0l54 21v90h-54Z"/>
+    <path fill="#205889" d="M21 111V51a15 15 0 0 1 30 0v60ZM78 29h22v32H78Z"/>
+    <path stroke="#fff8e8" stroke-width="8" d="M-3 0h125"/>
+  </g>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="412" cy="305" r="65" fill="#f7eacc" opacity=".84"/>
+<path fill="#517fa0" d="M0 356q67-28 178 20t199 57H0ZM534 437l108-39 68 2 133-49 192 37 103 49Z"/>
+<path fill="url(#sea)" d="M0 432h1600v468H0Z"/>
+<path stroke="#bdece8" opacity=".38" stroke-width="3" d="M0 449h297m55 0h123M362 464h104m-124 18h47m9 0h97M312 501h131m16 0h60M266 535h96m18 0h64M45 619h134m119 0h142M523 481h210M480 747h244M72 800h223M4 709h90M671 582h233"/>
+<path fill="#e2e1d9" d="M601 559h92l-14 11h-66ZM650 465v87h-48ZM656 483l32 69h-32Z"/>
+<path fill="#344e70" d="M727 566l136-78 92-17 72-87 118 9 455-153v660H938l95-107 132-66 41-60-152-70Z"/>
+<use href="#house" transform="translate(965 397) scale(.65)"/>
+<use href="#house" transform="translate(1063 346) scale(.85)"/>
+<use href="#house" transform="translate(1184 299)"/>
+<use href="#house" transform="translate(1360 252) scale(1.5)"/>
+<use href="#house" transform="translate(1143 424) scale(1.25)"/>
+<use href="#house" transform="translate(995 488) scale(.92)"/>
+<path fill="#e0e4dc" d="M1266 660V322h190v338Z"/>
+<path fill="#18559b" d="M1258 322a103 103 0 0 1 206 0ZM1321 539V410a40 40 0 0 1 80 0v129Z"/>
+<path fill="#4084bc" d="M1258 322a103 103 0 0 1 103-103q-52 17-58 103Z"/>
+<use href="#house" transform="translate(1440 390) scale(1.7)"/>
+<use href="#house" transform="translate(1190 544) scale(1.55)"/>
+<path fill="#7999b6" d="M923 900v-48h81v-43h81v-43h81v-43h81v-43h81v-43h272v263Z"/>
+<use href="#house" transform="translate(1345 642) scale(2.5)"/>
+</svg>

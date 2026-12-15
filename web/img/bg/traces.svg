@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <radialGradient id="sky" cx="50%" cy="50%" r="72%">
+    <stop stop-color="#064032"/><stop offset="1" stop-color="#01090d"/>
+  </radialGradient>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<defs>
+  <pattern id="pins" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="12" cy="12" r="1.3" fill="#409677" opacity=".34"/>
+  </pattern>
+  <g id="bus" fill="none">
+    <path d="M110 12H170l120 120H604l80 80H734"/>
+    <circle cx="739" cy="212" r="5"/>
+    <path d="M110 28H178l120 120H585l80 80H715"/>
+    <circle cx="720" cy="228" r="5"/>
+    <path d="M110 44H186l120 120H453l80 80H583"/>
+    <circle cx="588" cy="244" r="5"/>
+    <path d="M110 60H194l120 120H669l80 80H799"/>
+    <circle cx="804" cy="260" r="5"/>
+    <path d="M110 76H202l120 120H588l80 80H718"/>
+    <circle cx="723" cy="276" r="5"/>
+    <path d="M110 92H210l120 120H600l80 80H730"/>
+    <circle cx="735" cy="292" r="5"/>
+    <path d="M110 108H218l120 120H645l80 80H775"/>
+    <circle cx="780" cy="308" r="5"/>
+    <path d="M110 124H226l120 120H621l80 80H751"/>
+    <circle cx="756" cy="324" r="5"/>
+    <path d="M110 140H234l120 120H643l80 80H773"/>
+    <circle cx="778" cy="340" r="5"/>
+    <path d="M110 156H242l120 120H592l80 80H722"/>
+    <circle cx="727" cy="356" r="5"/>
+    <path d="M110 172H250l120 120H561l80 80H691"/>
+    <circle cx="696" cy="372" r="5"/>
+    <path d="M110 188H258l120 120H439l80 80H569"/>
+    <circle cx="574" cy="388" r="5"/>
+  </g>
+  <g id="quadrant">
+    <use href="#bus" stroke="#31ff9c" stroke-width="9" stroke-opacity=".065"/>
+    <use href="#bus" stroke="#26856a" stroke-width="2"/>
+    <path d="M110 60H194l120 120H490l80 80H810M110 156H242l120 120H460l80 80H820" stroke="#56ff9b" fill="none"/>
+    <path d="M60 110V430M78 110V280l120 120V460M96 110V260l150 150V460M114 110V240l160 160V470" stroke="#24b386" fill="none" stroke-width="3"/>
+    <rect x="153" y="62" width="84" height="64" rx="5" fill="#041d1b" stroke="#319877"/>
+    <path d="M164 71h62M164 117h62" stroke="#60c78e" stroke-width="10" stroke-dasharray="4 5"/>
+  </g>
+</defs>
+<rect width="1600" height="900" fill="url(#pins)"/>
+<g transform="translate(800 450) rotate(-12)">
+  <use href="#quadrant"/>
+  <use href="#quadrant" transform="scale(-1 1)"/>
+  <use href="#quadrant" transform="scale(1 -1)"/>
+  <use href="#quadrant" transform="scale(-1)"/>
+  <rect x="-138" y="-138" width="276" height="276" rx="12" fill="#081919" stroke="#339d74" stroke-width="15" stroke-dasharray="5 5"/>
+  <rect x="-117" y="-117" width="234" height="234" rx="9" fill="url(#sky)" stroke="#57ffb3"/>
+  <path d="M-80-80H80V80H-80Z M-60-60H60V60H-60Z" stroke="#4afab4" stroke-width="6" opacity=".42" fill="none"/>
+  <rect x="-45" y="-45" width="90" height="90" fill="#42ffab" opacity=".35"/>
+  <path d="M-110-110h26l-26 26Z" fill="#bcff88"/>
+</g>
+</svg>

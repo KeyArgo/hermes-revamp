@@ -36,6 +36,46 @@ const THEMES = [
     bg: "#eef1f7", "bg-2": "#e7ebf2", panel: "rgba(255,255,255,0.9)", "panel-solid": "#ffffff",
     "glass-brd": "rgba(20,30,50,0.12)", txt: "#1d2536", "txt-dim": "#5b6478",
     accent: "#0a86c8", "accent-2": "#7a5cff", stage: "#dfe4ee" } },
+  { id: "neon-hud", name: "Neon HUD", swatch: ["#030711", "#18edff"], vars: {
+    bg: "#030711", "bg-2": "#080f1c", panel: "rgba(10,21,36,0.88)", "panel-solid": "#0a1524",
+    "glass-brd": "rgba(24,237,255,0.16)", txt: "#e5fbff", "txt-dim": "#8db4cc",
+    accent: "#18edff", "accent-2": "#ff44ce", stage: "#01040b" } },
+  { id: "holo-glass", name: "Holo glass", swatch: ["#09131e", "#a1faff"], vars: {
+    bg: "#09131e", "bg-2": "#101e30", panel: "rgba(22,39,59,0.88)", "panel-solid": "#16273b",
+    "glass-brd": "rgba(161,250,255,0.16)", txt: "#f0faff", "txt-dim": "#a6bfd7",
+    accent: "#a1faff", "accent-2": "#e2acff", stage: "#060c18" } },
+  { id: "terminal", name: "Terminal", swatch: ["#020b07", "#49ff88"], vars: {
+    bg: "#020b07", "bg-2": "#05150d", panel: "rgba(9,32,22,0.88)", "panel-solid": "#092016",
+    "glass-brd": "rgba(73,255,136,0.16)", txt: "#dbffe6", "txt-dim": "#84bb98",
+    accent: "#49ff88", "accent-2": "#acffce", stage: "#010603" } },
+  { id: "reactor", name: "Reactor", swatch: ["#03091c", "#409aff"], vars: {
+    bg: "#03091c", "bg-2": "#071332", panel: "rgba(12,28,65,0.88)", "panel-solid": "#0c1c41",
+    "glass-brd": "rgba(64,154,255,0.16)", txt: "#eef5ff", "txt-dim": "#9cb4e1",
+    accent: "#409aff", "accent-2": "#f5fcff", stage: "#010517" } },
+  { id: "cyber-amber", name: "Cyber amber", swatch: ["#100a04", "#ffbb36"], vars: {
+    bg: "#100a04", "bg-2": "#1b1107", panel: "rgba(39,25,12,0.88)", "panel-solid": "#27190c",
+    "glass-brd": "rgba(255,187,54,0.16)", txt: "#fff0ce", "txt-dim": "#c9a981",
+    accent: "#ffbb36", "accent-2": "#ff713c", stage: "#090502" } },
+  { id: "quantum", name: "Quantum", swatch: ["#0c0618", "#b989ff"], vars: {
+    bg: "#0c0618", "bg-2": "#140d27", panel: "rgba(32,19,55,0.88)", "panel-solid": "#201337",
+    "glass-brd": "rgba(185,137,255,0.16)", txt: "#f5ebff", "txt-dim": "#b6a2d7",
+    accent: "#b989ff", "accent-2": "#c1ff45", stage: "#060210" } },
+  { id: "olympus", name: "Olympus", swatch: ["#f6f3eb", "#916514"], vars: {
+    bg: "#f6f3eb", "bg-2": "#ebe7dc", panel: "rgba(255,254,249,0.93)", "panel-solid": "#fffef9",
+    "glass-brd": "rgba(101,75,30,0.18)", txt: "#252632", "txt-dim": "#615d55",
+    accent: "#916514", "accent-2": "#546989", stage: "#e4dfd3" } },
+  { id: "messenger", name: "Messenger", swatch: ["#070e22", "#f4cb76"], vars: {
+    bg: "#070e22", "bg-2": "#0d1933", panel: "rgba(18,35,64,0.9)", "panel-solid": "#122340",
+    "glass-brd": "rgba(244,203,118,0.18)", txt: "#faf4e4", "txt-dim": "#afbdd5",
+    accent: "#f4cb76", "accent-2": "#88bde9", stage: "#040918" } },
+  { id: "aegean", name: "Aegean", swatch: ["#073355", "#f6fcff"], vars: {
+    bg: "#073355", "bg-2": "#0a4066", panel: "rgba(12,72,108,0.92)", "panel-solid": "#0c486c",
+    "glass-brd": "rgba(209,250,255,0.2)", txt: "#ffffff", "txt-dim": "#bddfe9",
+    accent: "#f6fcff", "accent-2": "#66e2de", stage: "#032440" } },
+  { id: "amphora", name: "Amphora", swatch: ["#110d0c", "#f08b58"], vars: {
+    bg: "#110d0c", "bg-2": "#1a1210", panel: "rgba(37,24,20,0.9)", "panel-solid": "#251814",
+    "glass-brd": "rgba(240,139,88,0.18)", txt: "#ffecdc", "txt-dim": "#d2ac98",
+    accent: "#f08b58", "accent-2": "#e9b46c", stage: "#090605" } },
 ];
 
 // Gradients: "theme" follows the scheme's own accents (the original soft glow);
@@ -49,6 +89,13 @@ const GRADIENTS = [
   { id: "ember", name: "Ember", a: "#ff5c5c", b: "#ffb25c" },
   { id: "custom", name: "Custom", a: null, b: null },
   { id: "none", name: "None", a: null, b: null },
+  { id: "laser", name: "Laser", a: "#18edff", b: "#ff44ce" },
+  { id: "prism", name: "Prism", a: "#91efff", b: "#937aff" },
+  { id: "phosphor", name: "Phosphor", a: "#49ff88", b: "#009d96" },
+  { id: "tungsten", name: "Tungsten", a: "#ffbb36", b: "#ff6326" },
+  { id: "ambrosia", name: "Ambrosia", a: "#e5b55b", b: "#8196c5" },
+  { id: "seafoam", name: "Seafoam", a: "#70e1db", b: "#347bcc" },
+  { id: "kiln", name: "Kiln", a: "#ef9356", b: "#963c36" },
 ];
 
 // Built-in scenes (original artwork, web/img/bg/*.svg).
@@ -58,6 +105,14 @@ const SCENES = [
   { id: "shrine", name: "Sakura shrine", file: "shrine.svg" },
   { id: "neon", name: "Neon city", file: "neon.svg" },
   { id: "lanterns", name: "Lantern night", file: "lanterns.svg" },
+  { id: "traces", name: "Logic board", file: "traces.svg" },
+  { id: "terrain", name: "Wireframe ridge", file: "terrain.svg" },
+  { id: "skyline", name: "Hologram city", file: "skyline.svg" },
+  { id: "orbital", name: "Orbital station", file: "orbital.svg" },
+  { id: "colonnade", name: "Temple at dusk", file: "colonnade.svg" },
+  { id: "summit", name: "Mount Olympus", file: "summit.svg" },
+  { id: "cyclades", name: "Cyclades", file: "cyclades.svg" },
+  { id: "hermes", name: "Winged helm of Hermes", file: "hermes.svg" },
 ];
 const sceneOf = (id) => SCENES.find((x) => x.id === id);
 
@@ -71,6 +126,16 @@ const LOOKS = [
   { id: "aurora", name: "Aurora", theme: "aurora", grad: "aurora", scene: "none", fx: "aurora", fxLevel: 2, thumb: "linear-gradient(135deg,#08121a,#1c6a62 55%,#6c8cff)" },
   { id: "paper", name: "Paper", theme: "paper", grad: "theme", scene: "none", fx: "off", fxLevel: 2, thumb: "linear-gradient(135deg,#eef1f7,#c9d6ea)" },
   { id: "classic", name: "Classic", theme: "auto", grad: "theme", scene: "none", fx: "off", fxLevel: 2, thumb: "linear-gradient(135deg,#0b0e14,#1d3a52)" },
+  { id: "nightlink", name: "Night link", theme: "neon-hud", grad: "laser", scene: "skyline", fx: "rain", fxLevel: 2 },
+  { id: "apogee", name: "Apogee", theme: "holo-glass", grad: "prism", scene: "orbital", fx: "stars", fxLevel: 1 },
+  { id: "mainframe", name: "Mainframe", theme: "terminal", grad: "phosphor", scene: "traces", fx: "matrix", fxLevel: 1 },
+  { id: "overdrive", name: "Overdrive", theme: "reactor", grad: "ocean", scene: "none", fx: "warp", fxLevel: 2, thumb: "radial-gradient(ellipse,#edfaff,#207eff 9%,#102d70 35%,#03091c 80%)" },
+  { id: "rangefinder", name: "Rangefinder", theme: "cyber-amber", grad: "tungsten", scene: "terrain", fx: "storm", fxLevel: 1 },
+  { id: "phase", name: "Phase shift", theme: "quantum", grad: "theme", scene: "none", fx: "aurora", fxLevel: 2, thumb: "linear-gradient(155deg,#0c0618,#6838ad 48%,#c1ff45 64%,#201337 85%)" },
+  { id: "hymn", name: "Olympus hymn", theme: "olympus", grad: "ambrosia", scene: "summit", fx: "snow", fxLevel: 1 },
+  { id: "winged", name: "Wings of Hermes", theme: "messenger", grad: "ambrosia", scene: "hermes", fx: "stars", fxLevel: 2 },
+  { id: "whitewash", name: "Aegean white", theme: "aegean", grad: "seafoam", scene: "cyclades", fx: "fireflies", fxLevel: 1 },
+  { id: "vesper", name: "Temple embers", theme: "amphora", grad: "kiln", scene: "colonnade", fx: "embers", fxLevel: 1 },
 ];
 
 const DEFAULTS = { theme: "aurora", grad: "aurora", accent: "", from: "#4cc2ff", to: "#b18cff", fx: "off", fxLevel: 1, bgStrength: 0.8, scene: "lanterns", look: "lantern" };

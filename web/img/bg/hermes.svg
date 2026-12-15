@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <radialGradient id="sky" r=".68">
+    <stop stop-color="#284565"/><stop offset=".65" stop-color="#102341"/><stop offset="1" stop-color="#070e22"/>
+  </radialGradient>
+  <linearGradient id="gold" x2=".25" y2="1">
+    <stop stop-color="#fae3a8"/><stop offset="1" stop-color="#bc8043"/>
+  </linearGradient>
+  <pattern id="key" width="80" height="60" patternUnits="userSpaceOnUse">
+    <path fill="none" stroke="#e2b874" stroke-width="5" d="M0 50h60V10H10v26h34V23H26M60 50h20"/>
+  </pattern>
+  <g id="wing" fill="url(#gold)">
+    <path d="M130 419C186 301 326 337 461 174 429 314 220 305 130 419Z"/>
+    <path d="M135 428C231 319 337 352 415 271 363 383 230 334 135 428Z"/>
+    <path d="M139 437C223 362 313 390 366 342 318 426 224 364 139 437Z"/>
+    <path d="M143 445Q193 404 307 400Q279 436 143 445Z"/>
+  </g>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<g opacity=".54">
+  <path fill="url(#key)" d="M0 60h1600v60H0ZM0 780h1600v60H0Z"/>
+  <path stroke="#e2b874" stroke-width="2" d="M0 54h1600M0 126h1600M0 774h1600M0 846h1600"/>
+</g>
+<g transform="translate(800 0)" opacity=".78">
+  <g fill="none" stroke="#e9c77f" opacity=".43">
+    <circle cy="450" r="281"/><circle cy="450" r="265" stroke-width="5" stroke-dasharray="1 12"/>
+    <path d="M-720 450h280M440 450h280"/>
+  </g>
+  <path fill="#ecc47e" d="M-409 425l6 19 19 6-19 6-6 19-6-19-19-6 19-6ZM409 425l6 19 19 6-19 6-6 19-6-19-19-6 19-6Z"/>
+  <use href="#wing"/><use href="#wing" transform="scale(-1 1)"/>
+  <path fill="url(#gold)" d="M-146 455C-142 231 142 231 146 455Q0 410-146 455ZM-212 495Q0 390 212 495Q0 475-212 495Z"/>
+  <path fill="url(#gold)" d="M-146 502l42-2 24 59 43 25-14 61-81-51ZM146 502l-42-2-24 59-43 25 14 61 81-51Z"/>
+  <path fill="#243b56" d="M-20 344 0 300 20 344 0 412Z"/>
+</g>
+</svg>
