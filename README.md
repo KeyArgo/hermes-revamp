@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="assets/catalog/banner.png" alt="REVamp — Winamp-Style Music, Skins & MilkDrop" width="100%"/>
+</p>
+
+<p align="center">
   <img src="assets/logo/mark.svg" width="88" height="88" alt="InovinLabs"/>
 </p>
 
